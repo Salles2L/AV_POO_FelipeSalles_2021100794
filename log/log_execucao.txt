@@ -1,0 +1,6 @@
+[20/06/2026 16:22:03] Usuário cadastrado: Carlos Silva (ID: 101)
+[20/06/2026 16:22:03] Usuário cadastrado: Ana Souza (ID: 102)
+[20/06/2026 16:22:03] Usuário cadastrado: Roberto Oliveira (ID: 201)
+[20/06/2026 16:22:03] Usuário cadastrado: Julia Costa (ID: 202)
+[20/06/2026 16:33:39] Chamado #1 aberto por Carlos Silva
+[20/06/2026 16:34:00] Chamado #1 atribuído ao técnico Roberto Oliveira
